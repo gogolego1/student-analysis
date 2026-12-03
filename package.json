@@ -1,0 +1,7 @@
+{
+  "name": "read-three-questions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "교원 직무연수 교수요목 2 실습: 검사 결과를 세 가지 질문으로 읽기",
+  "engines": { "node": ">=20" }
+}
